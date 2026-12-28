@@ -1,0 +1,127 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-image: url('img/loginbg.jpg');
+  background-size: 1100px;  
+  background-position: center center;
+}
+
+.header {
+  background-color: rgba(242, 242, 242, 0.4); /* Adding some transparency */
+  padding: 20px;
+}
+
+.header-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-size: 30px;
+  font-weight: bold;
+  color: maroon; /* Maroon color for the logo */
+}
+
+.nav-buttons button {
+  margin-left: 10px;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  background-color: #ac3535;
+  color: white;
+  cursor: pointer;
+}
+
+.nav-buttons button:hover {
+  background-color: #830e0e;
+}
+
+.login-container {
+  display: flex;
+  justify-content: center;
+  margin-top: 50px;
+}
+
+.login-box {
+  background-color: rgba(247, 230, 230, 0.6); /* Adding some transparency */
+  padding: 40px; /* Increased padding for a larger login box */
+  border-radius: 10px;
+  margin: 0 20px;
+  backdrop-filter: blur(10px); /* Apply blur effect */
+}
+
+.login-box h2 {
+  margin-bottom: 10px;
+  color: rgb(12, 0, 0); 
+}
+
+.login-box form {
+  display: flex;
+  flex-direction: column;
+}
+
+.login-box label {
+  margin-bottom: 5px;
+}
+
+.login-box input {
+  padding: 15px; /* Increased padding for input fields */
+  margin-bottom: 15px; /* Increased margin for input fields */
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+.login-box input:focus {
+  border-color: #555;
+}
+
+.login-box a {
+  text-decoration: none;
+  color: rgb(0, 0, 202);
+}
+
+.login-box a:hover {
+  text-decoration: underline;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+}
+
+.logo-img {
+  height: 100px; /* Adjust the height as needed */
+  margin-right: 10px;
+}
+
+.logo-text {
+  font-size: 30px;
+  font-weight: bold;
+  color: maroon; /* Color for the logo text */
+}
+
+.login-box input{
+  padding: 15px 30px; /* Increased padding for the button */
+  border: none;
+  border-radius: 5px;
+  color: rgb(0, 0, 0);
+}
+
+#btn {
+  color: rgb(0, 0, 0); 
+  background-color: maroon;
+  padding: 15px 30px; 
+  border: none;
+  border-radius: 5px;
+
+}
+
+#btn:hover {
+  color: rgb(255, 255, 255); 
+  background-color: #4e0404;
+  text-decoration: underline;
+}
+
+

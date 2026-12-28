@@ -1,0 +1,130 @@
+.alert {
+    padding: 10px;
+    margin-bottom: 20px;
+    border-radius: 5px;
+}
+
+.alert-success {
+    color: #155724;
+    background-color: #d4edda;
+    border-color: #c3e6cb;
+}
+
+.alert-danger {
+    color: #721c24;
+    background-color: #f8d7da;
+    border-color: #f5c6cb;
+}
+.red-strip {
+    background-color: rgb(100, 43, 43);
+    color: white;
+    padding: 10px 20px; 
+    font-size: 18px; 
+    font-weight: bold; 
+    text-align: center;
+    margin-top: 20px; 
+    margin-bottom: 20px;
+}
+
+.column-design {
+    background-color: #f9f9f9;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+}
+
+.profile-photo {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    object-fit: cover;
+    transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+}
+
+.profile-photo:hover, .column-design:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.dashboardstu {
+    color: rgb(165, 12, 12);
+    text-align: center;
+    line-height: 200px;
+    border-radius: 10;
+}
+
+.navbar {
+    background-color: rgb(121, 36, 36);
+}
+
+.navbar-brand, .nav-link {
+    color: white !important;
+}
+
+.nav-link.active, .nav-link:hover {
+    color: #c7beb3 !important;
+}
+
+.styled-button {
+    background: none;
+    border: none;
+    padding: 10px 15px;
+    font-size: 25px;
+    cursor: pointer;
+    margin-left: 10px;
+    color: #ffffff;
+    text-decoration: none;
+}
+
+.styled-button:hover {
+    text-decoration: underline;
+}
+
+.forms-section h2 {
+    color: rgb(165, 12, 12);
+}
+
+.form-buttons {
+    text-align: center;
+    margin-top: 10px;
+}
+
+.form-buttons button {
+    background: none;
+    border: none;
+    padding: 10px 15px;
+    font-size: 25px;
+    cursor: pointer;
+    margin: 0 10px;
+    color: #910c0c;
+    text-decoration: none;
+}
+
+.form-buttons button:hover {
+    text-decoration: underline;
+}
+ 
+ /* Custom scrollbar */
+ .student-list {
+     max-height: 400px; /* Set max height to enable scrollbar */
+     overflow-y: auto; /* Enable vertical scrollbar */
+     scrollbar-width: thin; /* Thin scrollbar */
+     scrollbar-color: #b91d1d #f3f4f6; /* Scrollbar track and thumb colors */
+ }
+ 
+ /* Track */
+ .student-list::-webkit-scrollbar-track {
+     background: #f3f4f6; /* Scrollbar track color */
+ }
+ 
+ /* Handle */
+ .student-list::-webkit-scrollbar-thumb {
+     background: #b91d1d; /* Scrollbar thumb color */
+     border-radius: 10px; /* Rounded thumb */
+ }
+ 
+ /* Handle on hover */
+ .student-list::-webkit-scrollbar-thumb:hover {
+     background: #792424; /* Darker thumb color on hover */
+ }

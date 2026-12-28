@@ -1,0 +1,143 @@
+.row {
+    display: grid;
+    grid-template-columns: 1fr 1fr; /* Two columns with equal width */
+    gap: 0px; /* Gap between grid items */
+}
+
+.container {
+    grid-column: 1; /* Place container in the first column */
+}
+
+.col-md-8.academic-details-column {
+    grid-column: 2; /* Place academic details column in the second column */
+}
+
+.red-strip {
+    background-color: rgb(100, 43, 43);
+    color: white;
+    padding: 10px 20px; 
+    font-size: 18px; 
+    font-weight: bold; 
+    text-align: center;
+    margin-top: 20px; 
+    margin-bottom: 20px; /* Increase margin-bottom value for a larger gap */
+}
+
+.column-design {
+    background-color: #f9f9f9;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out; /* Add transition effect for transform and box-shadow */
+}
+
+.profile-photo {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    object-fit: cover;
+    transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out; /* Transition effect for zoom and box-shadow */
+    align-items: center;
+}
+
+.profile-photo:hover, .column-design:hover {
+    transform: translateY(-5px); /* Zoom effect with translation on hover */
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); /* Add shadow on hover */
+}
+
+.subheading {
+    font-size: 16px;
+    font-weight: bold;
+    padding: 5px 20px;
+}
+
+.cgpa-container {
+    margin-bottom: 10px; /* Add some space at the bottom */
+}
+
+body {
+    background-color: #f8f9fa; /* Change overall background color */
+}
+
+/* Make the Academic Details column scrollable */
+.academic-details-column {
+    max-height: 500px; /* Set maximum height */
+    overflow-y: auto; /* Enable vertical scrollbar */
+}
+
+/* Styling for the certificates and internship details */
+.certificate, .internship {
+    margin-top: 1rem;
+    padding: 1rem;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    background-color: #ffffff;
+    transition: transform 0.3s ease;
+    font-size: 3rem; 
+}
+
+.certificate:hover, .internship:hover {
+    transform: translateY(-5px);
+}
+
+.certificate-heading, .internship-heading {
+    font-size: 1rem; /* Increase font size */
+    font-weight: bold;
+    color: #4a5568;
+    margin-bottom: 0.5rem;
+}
+
+.certificate-details, .internship-details {
+    color: #6b7280;
+    font-size: 0.9rem; /* Decrease font size */
+}
+
+.certificate-date, .internship-date {
+    margin-top: 0.5rem;
+    font-size: 0.8rem; /* Decrease font size */
+    color: #6b7280;
+}
+
+.navbar {
+    background-color: rgb(121, 36, 36); /* Change navbar background color */
+}
+
+.navbar-brand, .nav-link {
+    color: white !important; /* Change navbar text color */
+}
+
+.nav-link.active, .nav-link:hover {
+    color: #c7beb3 !important; /* Change active and hover text color */
+}
+
+.profile-btns button {
+    margin-right: 10px; /* Add margin between buttons */
+}
+
+@media (min-width: 768px) {
+    .nav-link {
+        transform: translate(5px, 5px); /* Adjust translation for larger screens */
+    }
+}
+
+.styled-button {
+    background: none;
+    border: none;
+    padding: 10px 15px;
+    font-size: 25px;
+    cursor: pointer;
+    margin-left: 10px; /* Adjust the margin as needed */
+    color: #ffffff; /* Change the font color */
+    text-decoration: none;
+}
+
+.styled-button:hover {
+    text-decoration: underline;
+}
+
+.dashboardstu {
+    color: rgb(165, 12, 12);
+    text-align: center;
+    line-height: 200px; /* Align text vertically in the center */
+    border-radius: 10
+}
